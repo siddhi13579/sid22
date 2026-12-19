@@ -1,0 +1,7 @@
+if (checkEmergency(userMessage)) {
+  addMessage(
+    "These symptoms may indicate a medical emergency. Please seek emergency medical care immediately or call 112 in India. Do not wait for an online assessment.",
+    "bot"
+  );
+  return;
+}
