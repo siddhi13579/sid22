@@ -1,0 +1,22 @@
+const emergencyKeywords = [
+  "sudden blurred vision",
+  "loss of vision",
+  "cannot see",
+  "chest pain",
+  "difficulty breathing",
+  "unconscious",
+  "face drooping",
+  "slurred speech",
+  "weakness on one side",
+  "severe headache",
+  "vomiting blood",
+  "severe dehydration"
+];
+
+function checkEmergency(message) {
+  const text = message.toLowerCase();
+
+  return emergencyKeywords.some(keyword =>
+    text.includes(keyword)
+  );
+}
